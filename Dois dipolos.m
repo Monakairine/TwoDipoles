@@ -1,7 +1,7 @@
 (* ::Package:: *)
 
 (* ::Title:: *)
-(*Dois Dipolos *)
+(*Dois Dipolos versao 2*)
 
 
 (* ::Subsubsection:: *)
