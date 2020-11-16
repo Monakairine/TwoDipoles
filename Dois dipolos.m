@@ -1,12 +1,7 @@
 (* ::Package:: *)
 
-(* ::Input:: *)
-(**)
-(*Import[dois_dipolos.m]*)
-
-
 (* ::Title:: *)
-(*Dois Dipolos*)
+(*Dois Dipolos *)
 
 
 (* ::Subsubsection:: *)
@@ -262,6 +257,10 @@
 (* ::Input:: *)
 (**)
 (*Plot[fzd,{z,1,200}]*)
+
+
+(* ::PageBreak:: *)
+(**)
 
 
 (* ::Title:: *)
