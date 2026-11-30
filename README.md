@@ -7,6 +7,16 @@ This is research from my PhD in Physics at the Federal University of Minas Gerai
 
 **Tools:** Python (NumPy, SciPy, Matplotlib), Jupyter and Mathematica.
 
+## Key result
+
+![Field correlation length versus source correlation length at seven heights](docs/images/field-vs-source-correlation-length.png)
+
+*Field correlation length σµ, the distance at which the cross-spectral density drops to 1/e, against the source correlation length δ. Both axes are in units of the wavelength λ. Each series is a plane at a height z above the source, from 0.02λ to 2λ.*
+
+- For δ ≥ λ/2, every height gives the same curve.
+- For δ < λ/2, measuring closer than λ/2 to the sample gives field correlation lengths below λ/2. That is beyond the diffraction limit.
+- Measuring at several heights z then makes it possible to recover a source correlation length δ below λ/2 from σµ.
+
 ## The question
 
 Every optical field fluctuates.
@@ -55,7 +65,7 @@ $|\eta| = 1$ means the field at the two points is fully coherent, and $|\eta| = 
 For dipoles along $z$, the trace of $\mathbf{W}$ reduces to one-dimensional integrals over the Bessel function $J_0$.
 They have no closed form, so they are solved numerically with $\lambda = 500$ nm.
 
-## Results
+## Coherence against distance
 
 ![Normalized cross-spectral density versus distance for five source correlation lengths](docs/images/coherence-vs-distance.png)
 
@@ -65,16 +75,6 @@ They have no closed form, so they are solved numerically with $\lambda = 500$ nm
 - As ρ grows, η oscillates and can turn negative. The field at the two points then oscillates out of phase.
 - For a small δ, the curves depend strongly on z. At z = 10 nm and δ = 10 nm, the coherence drops within a few tens of nanometres.
 - As δ grows, the curves move together. At δ = 250 nm they collapse into one.
-
-![Field correlation length versus source correlation length at seven heights](docs/images/field-vs-source-correlation-length.png)
-
-*Field correlation length σµ, the distance at which the cross-spectral density drops to 1/e, against the source correlation length δ. Both axes are in units of λ. Each series is a plane at a height z from 0.02λ to 2λ.*
-
-This is the key result:
-
-- For δ ≥ λ/2, every height gives the same curve.
-- For δ < λ/2, measuring closer than λ/2 to the sample gives field correlation lengths below λ/2. That is beyond the diffraction limit.
-- Measuring at several heights z then makes it possible to recover a source correlation length δ below λ/2 from σµ.
 
 ## What is in this repository
 
