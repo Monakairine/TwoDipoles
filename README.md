@@ -37,29 +37,29 @@ This project asks two things:
 The source is an infinite, flat sheet of dipoles at $z = 0$.
 The dipoles have a Gaussian correlation of length $\delta$:
 
-$$
+```math
 \langle p_m^*(\mathbf{r}_1')\, p_n(\mathbf{r}_2') \rangle = \tilde p_m^* \tilde p_n \, \frac{e^{-|\mathbf{r}_1' - \mathbf{r}_2'|^2/\delta^2}}{\pi \delta^2}
-$$
+```
 
 The field comes from the dyadic Green's function.
 The Weyl expansion writes the spherical wave as a sum of plane waves:
 
-$$
+```math
 \frac{e^{ik|\mathbf{r}-\mathbf{r}'|}}{|\mathbf{r}-\mathbf{r}'|} = \frac{ik}{2\pi}\iint_{-\infty}^{\infty} \frac{dp\,dq}{m}\, e^{ik[p(x-x') + q(y-y') + m|z-z'|]},
 \qquad
 m = \begin{cases} \sqrt{1-p^2-q^2} & p^2+q^2 \le 1 \\ i\sqrt{p^2+q^2-1} & p^2+q^2 > 1 \end{cases}
-$$
+```
 
 This splits the field into two parts:
 
 - **Propagating waves** ($p^2 + q^2 \le 1$) reach the far field. Their contribution does not depend on the height $z$.
 - **Evanescent waves** ($p^2 + q^2 > 1$) carry the fine detail of the source. Their contribution decays as $e^{-2kz\sqrt{p^2+q^2-1}}$, so they matter only close to the sample.
 
-Coherence is measured with the cross-spectral density matrix, $W_{ij}(\mathbf{r}_1,\mathbf{r}_2,\omega) = \langle E_i^*(\mathbf{r}_1,\omega)\, E_j(\mathbf{r}_2,\omega) \rangle$, and the spectral degree of coherence:
+Coherence is measured with the cross-spectral density matrix, $`W_{ij}(\mathbf{r}_1,\mathbf{r}_2,\omega) = \langle E_i^*(\mathbf{r}_1,\omega)\, E_j(\mathbf{r}_2,\omega) \rangle`$, and the spectral degree of coherence:
 
-$$
+```math
 \eta(\mathbf{r}_1,\mathbf{r}_2,\omega) = \frac{\mathrm{Tr}\,\mathbf{W}(\mathbf{r}_1,\mathbf{r}_2,\omega)}{\sqrt{\mathrm{Tr}\,\mathbf{W}(\mathbf{r}_1,\mathbf{r}_1,\omega)}\,\sqrt{\mathrm{Tr}\,\mathbf{W}(\mathbf{r}_2,\mathbf{r}_2,\omega)}}
-$$
+```
 
 $|\eta| = 1$ means the field at the two points is fully coherent, and $|\eta| = 0$ means it is incoherent.
 For dipoles along $z$, the trace of $\mathbf{W}$ reduces to one-dimensional integrals over the Bessel function $J_0$.
