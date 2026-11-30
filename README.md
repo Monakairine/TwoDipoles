@@ -45,8 +45,12 @@ The field comes from the dyadic Green's function.
 The Weyl expansion writes the spherical wave as a sum of plane waves:
 
 ```math
-\frac{e^{ik|\mathbf{r}-\mathbf{r}'|}}{|\mathbf{r}-\mathbf{r}'|} = \frac{ik}{2\pi}\iint_{-\infty}^{\infty} \frac{dp\,dq}{m}\, e^{ik[p(x-x') + q(y-y') + m|z-z'|]},
-\qquad
+\frac{e^{ik|\mathbf{r}-\mathbf{r}'|}}{|\mathbf{r}-\mathbf{r}'|} = \frac{ik}{2\pi}\iint_{-\infty}^{\infty} \frac{dp\,dq}{m}\, e^{ik[p(x-x') + q(y-y') + m|z-z'|]}
+```
+
+where
+
+```math
 m = \begin{cases} \sqrt{1-p^2-q^2} & p^2+q^2 \le 1 \\ i\sqrt{p^2+q^2-1} & p^2+q^2 > 1 \end{cases}
 ```
 
